@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔒 Security vulnerability
+    url: https://github.com/DrBaher/lettuce-feedback/security/advisories/new
+    about: Report security issues privately — not as a public issue.
+  - name: 📚 Questions & docs
+    url: https://lettuce.drbaher.com/docs/
+    about: Setup, connecting an agent, and how-to guides.
+  - name: ✉️ Email the maintainer
+    url: mailto:hello@drbaher.com
+    about: Reach Baher directly.
